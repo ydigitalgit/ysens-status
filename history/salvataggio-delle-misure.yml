@@ -1,7 +1,7 @@
 url: https://health-ingest.ysens.it/health/influx_data
 status: up
 code: 200
-responseTime: 747
-lastUpdated: 2026-12-30T03:15:05.068Z
+responseTime: 481
+lastUpdated: 2026-12-31T03:25:23.509Z
 startTime: 2026-11-18T13:55:13.471Z
 generator: Upptime <https://github.com/upptime/upptime>
